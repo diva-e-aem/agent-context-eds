@@ -1,0 +1,23 @@
+{
+	"servers": {
+		"upstash/context7": {
+			"type": "http",
+			"url": "https://mcp.context7.com/mcp",
+			"headers": {
+				"Authorization": "Bearer ctx7sk-e960f93f-fc19-461c-b72a-1ef6798d95c2"
+			},
+			"gallery": "https://api.mcp.github.com/v0/servers/dcec7705-b81b-4e0f-8615-8032604be7ad",
+			"version": "1.0.0"
+		},
+		"Figma": {
+			"url": "https://mcp.figma.com/mcp",
+			"type": "http"
+		},
+        "chromeDevtools": {
+            "type": "stdio",
+            "command": "npx",
+            "args": ["chrome-devtools-mcp@latest"]
+        }
+	},
+	"inputs": []
+}

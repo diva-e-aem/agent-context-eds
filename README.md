@@ -2,6 +2,11 @@
 
 This repository contains custom instructions, skills, prompts, and agents designed to enhance the capabilities of AI coding agents. Specifically tailored for Edge Delivery Services (EDS) in AEM Sites and Adobe Commerce development. These resources are intended to be used with AI coding agents like GitHub Copilot, providing them with the necessary context and guidance to assist developers more effectively.
 
+## Internal Links
+
+- [Evaluate EDS development with AI Tooling & Skills from Helix Project](https://diva-e.atlassian.net/browse/DRND-423)
+- [Context Engineering for Better AI Agent Results](https://diva-e.atlassian.net/wiki/spaces/KB/pages/777256966/Context+Engineering+for+Better+AI+Agent+Results)
+
 ## Adobe Guidelines for AI Tools
 
 - See [Developing with AI Coding Agents](https://www.aem.live/developer/ai-coding-agents)

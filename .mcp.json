@@ -1,4 +1,4 @@
-{
+ {
 	"mcpServers": {
 		"chromeDevtools": {
 			"type": "stdio",
@@ -28,8 +28,8 @@
 			}
 		},
 		"da-live-admin": {
-		"type": "streamable-http",
-		"url": "https://mcp.adobeaemcloud.com/adobe/mcp/da"
+			"type": "streamable-http",
+			"url": "https://mcp.adobeaemcloud.com/adobe/mcp/da"
 		}
 	}
 }

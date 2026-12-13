@@ -1,4 +1,4 @@
-# Adobe Commerce - Edge Delivery Services storefront application
+# Adobe Commerce - Edge Delivery Services Storefront application
 
 ## Project Overview
 
@@ -111,7 +111,7 @@ Run `npm run install:dropins` after changes.
 
 ### Local Development
 
-Access locally at `http://192.168.56.101:3000`
+Access locally at `http://localhost:3000`
 
 ## Key Conventions
 
@@ -134,11 +134,11 @@ Access locally at `http://192.168.56.101:3000`
 
 ## Development Workflow Rules
 
-- When you get a request to implement a new feature, debug an issue, or make any code updates on the EDS Storefront app, always search for relevant information and read the official dev docs before planning and code changes: #file:./.agents/wiki/commerce-storefront-docs.md
+- When you get a request to implement a new feature, debug an issue, or make any code updates on the EDS Storefront app, always search for relevant information and read the official dev docs before planning and code changes: `<workspace-root>/.agents/wiki/commerce-storefront-docs.md`
 
 - Before working with the codebase always use context7 to retrieve relevant project context technical documentation and best practice guidelines to ensure your suggestions are accurate and offer the best solution.
 
-- Before starting work, use #file:./.agents/skills/discover-skills to find relevant skills for feature implementations and EDS app development.
+- Before starting work, use `<workspace-root>/.agents/skills/discover-skills` to find relevant skills for feature implementations and EDS app development.
 
 - Use 'chromeDevtools' MCP server tools to inspect, test and debug pages during local development or on staging/live environments. Always check for console errors, network requests, and component rendering to identify issues and perform E2E browser testing.
 

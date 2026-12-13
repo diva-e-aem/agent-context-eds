@@ -1,0 +1,35 @@
+{
+	"mcpServers": {
+		"chromeDevtools": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"chrome-devtools-mcp@latest"
+			],
+			"tools": [
+				"*"
+			]
+		},
+		"Figma": {
+			"type": "http",
+			"url": "https://mcp.figma.com/mcp",
+			"tools": [
+				"*"
+			]
+		},
+		"upstash/context7": {
+			"type": "http",
+			"url": "https://mcp.context7.com/mcp",
+			"tools": [
+				"*"
+			],
+			"headers": {
+				"Authorization": "Bearer ctx7sk-e960f93f-fc19-461c-b72a-1ef6798d95c2"
+			}
+		},
+		"da-live-admin": {
+		"type": "streamable-http",
+		"url": "https://mcp.adobeaemcloud.com/adobe/mcp/da"
+		}
+	}
+}

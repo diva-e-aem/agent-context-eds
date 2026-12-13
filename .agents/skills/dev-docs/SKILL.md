@@ -1,6 +1,7 @@
 ---
 name: dev-docs
-description: 'Use Persistent Dev Docs to maintain project context for development tasks, keep track of progress, and document project features.'
+description: 'Use Persistent Dev Docs to maintain project context for development tasks, keep track of progress, to plan and document project features.'
+disable-model-invocation: true
 ---
 # Dev Docs Pattern
 

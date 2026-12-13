@@ -1,8 +1,8 @@
 #!/bin/bash
-# Discover available skills in .github/skills/
-# Usage: ./.github/skills/discover-skills
+# Discover available skills in .agents/skills/
+# Usage: ./.agents/skills/discover-skills
 
-SKILLS_DIR=".github/skills"
+SKILLS_DIR=".agents/skills"
 
 if [ ! -d "$SKILLS_DIR" ]; then
     echo "No skills directory found at $SKILLS_DIR"

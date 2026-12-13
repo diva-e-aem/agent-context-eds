@@ -1,8 +1,8 @@
 ---
 name: block-readme
-description: 'Use this file contents as a template for creating a README.md file for a block component.'
+description: 'Use this skill to create or update a block component README.md file. All components in the application /blocks/ folder must have a readme file with specific block information.'
+disable-model-invocation: true
 ---
-
 Create a file README.md in the block's folder and fill in the sections below with relevant information about the block.
 If a section is not applicable, add a comment block around the section to hide it. This way future developers can see the section and know if they need to uncomment and fill in the section.
 

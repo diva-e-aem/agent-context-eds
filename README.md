@@ -9,9 +9,9 @@ This repository contains EDS, AEM and Commerce-specific agent context to enhance
 
 ## How Skills Work
 
-Each skill is a directory in '.github/skills/skill-name/':
+Each skill is a directory in '.agents/skills/skill-name/':
 ```
-.github/skills/
+.agents/skills/
   └── {skill-name}/
       ├── SKILL.md        # Main instructions (required)
       ├── scripts/        # Optional supporting scripts
@@ -21,12 +21,11 @@ Each skill is a directory in '.github/skills/skill-name/':
 ## How To Use
 
 - Place at the root of your project or workspace. Or whereever else fits your local setup.
-- AGENTS.md is usually placed inside the app folder.
 - Fork/Clone/Download this repository and customize to fit your project needs.
 
 ## Agent Workflow
 
-1. **Discover available skills** by running '.github/skills/discover-skills'
+1. **Discover available skills** by running '.agents/skills/discover-skills'
 2. See [How Copilot uses skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills#how-copilot-uses-skills)
 
 This agent context repo follows the [dotagents convention](https://github.com/bgreenwell/dotagents/tree/main) for standartizing agent context instructions across different LLM model providers.
@@ -47,7 +46,7 @@ This agent context repo follows the [dotagents convention](https://github.com/bg
 
 - [Helix MCP Server](https://github.com/cloudadoption/helix-mcp) - Tools for developers and administators of sites deployed with AEM Edge Delivery Services and Document Authoring.
 
-- [Adobe AI Registry - MCP Servers and Agent Skills](https://developer.adobe.com/internals/mcp-registry-web-app) 
+- [Adobe AI Registry - MCP Servers and Agent Skills](https://developer.adobe.com/internals/mcp-registry-web-app)
 
 ---
 
